@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Membership</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <h3>Membership</h3>
+    <a href="flowchart.html" class="btn small">Flow</a>
+    <button onclick="logout()" class="btn small">Logout</button>
+</nav>
+
+<div class="container">
+
+<div class="card glass">
+    <h2>Add Membership</h2>
+
+    <input type="text" id="mnumber" placeholder="Membership Number" required>
+
+    <h4>Select Duration</h4>
+
+    <label>
+        <input type="radio" name="duration" value="6" checked>
+        6 Months
+    </label>
+
+    <label>
+        <input type="radio" name="duration" value="12">
+        1 Year
+    </label>
+
+    <label>
+        <input type="radio" name="duration" value="24">
+        2 Years
+    </label>
+
+    <br><br>
+
+    <label>
+        <input type="checkbox" id="activeCheck">
+        Active Membership
+    </label>
+
+    <br><br>
+
+    <button onclick="addMembership()" class="btn">Save Membership</button>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
