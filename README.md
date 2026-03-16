@@ -1,4 +1,4 @@
-# Event_management_Assignment
+# Event_management_website
 
 A full-stack web application built using **Spring Boot + MySQL (Backend)** and **HTML, CSS, JavaScript (Frontend)**.
 
